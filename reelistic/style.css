@@ -1,0 +1,28 @@
+/* Styled Media Receiver stylesheet for Reelistic */
+
+.background {
+    background: radial-gradient(circle at 50% 35%, #4C5562 0%, #3E4550 60%, #2C323B 100%);
+    background-color: #3E4550; /* fallback if gradients are unsupported */
+}
+
+/* Logo shown while the receiver is launching (~1/3 of screen width) */
+.logo {
+    background-image: url(logo.png);
+}
+
+/* Playback scrubber — color accent */
+.progressBar {
+    background-color: rgb(255, 125, 65); /* #FF7D41 */
+}
+
+/* Idle screen (connected, nothing playing) */
+.splash {
+    background: center / cover no-repeat url(splash.png);
+    background-color: #3E4550;
+}
+
+/* Small watermark shown during playback (57x57) */
+.watermark {
+    background-image: url(watermark.png);
+    background-size: 57px 57px;
+}
