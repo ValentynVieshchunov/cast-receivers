@@ -1,0 +1,11 @@
+<cast-media-player></cast-media-player>
+<style>
+  cast-media-player {
+    --background-color: #3E4550;
+    --progress-color: #FF7D41;      /* terracotta scrubber, during playback */
+    --splash-image: url('splash.png');
+    --theme-hue: 20;
+  }
+</style>
+<script src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>
+<script>cast.framework.CastReceiverContext.getInstance().start();</script>
